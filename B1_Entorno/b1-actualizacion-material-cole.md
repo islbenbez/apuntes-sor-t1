@@ -5,7 +5,7 @@
 - **Fecha de entrega:** 27/11/2026
 
 ---
-H
+
 
 ## **🎯 Qué se pedía**
 
@@ -44,8 +44,9 @@ H
 
 ## **🔗 Enlaces**
 
-- **Vídeo de esta fase:** https://youtu.be/XXXXXXXXXXX[1]
-- **Playlist:** https://www.youtube.com/playlist?list=PLQnyGFz_b4Ug[1]
+- **Vídeo de esta fase:** https://youtu.be/SxH5l48s3Jg
+- **Playlist:** https://youtube.com/playlist?list=PLQFBQ1NIrBuk&si=CACGNbNRE9IrU8i8
+-
 
 ## **💭 Dudas / a repasar**
 
